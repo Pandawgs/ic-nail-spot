@@ -1,0 +1,21 @@
+@import "tailwindcss";
+
+@theme {
+  /* You can add your custom IC Nail Spot colors here if needed */
+  --color-pink-50: #fff1f2;
+  --color-pink-500: #f43f5e;
+  --color-pink-600: #e11d48;
+}
+
+/* v4 uses standard CSS selectors for global styles */
+body {
+  background-color: var(--color-zinc-50);
+  color: var(--color-zinc-900);
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+/* If you really want to use @apply, it works like this now: */
+.btn-primary {
+  @apply bg-pink-500 text-white py-4 rounded-2xl font-bold;
+}
