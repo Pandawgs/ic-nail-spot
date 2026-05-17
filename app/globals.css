@@ -19,3 +19,18 @@ body {
 .btn-primary {
   @apply bg-pink-500 text-white py-4 rounded-2xl font-bold;
 }
+/* Make the calendar match your red theme */
+.react-datepicker__header {
+  background-color: white !important;
+  border-bottom: 1px solid #f3f4f6 !important;
+}
+
+.react-datepicker__day--selected {
+  background-color: #dc2626 !important; /* This is red-600 */
+  border-radius: 0.75rem !important;
+}
+
+.react-datepicker__day--keyboard-selected {
+  background-color: #fecaca !important; /* red-200 */
+  color: #dc2626 !important;
+}
